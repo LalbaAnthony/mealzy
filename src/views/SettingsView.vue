@@ -186,6 +186,17 @@ onMounted(async () => {
       </MdButton>
     </MdCard>
 
+    <p class="settings-view__credit">
+      Made by
+      <a
+        class="settings-view__credit-link"
+        href="https://anthonylalba.com/"
+        target="_blank"
+        rel="noopener noreferrer"
+        >Anthony Lalba</a
+      >
+    </p>
+
     <DeleteAllDataDialog
       :open="eraseDialogOpen"
       :summary="settings.dataSummary"
@@ -236,6 +247,17 @@ onMounted(async () => {
 
 .settings-view__title--danger {
   color: var(--md-sys-color-error);
+}
+
+.settings-view__credit {
+  font-size: var(--md-sys-typescale-body-medium-size);
+  line-height: var(--md-sys-typescale-body-medium-line-height);
+  color: var(--md-sys-color-on-surface-variant);
+  text-align: center;
+}
+
+.settings-view__credit-link {
+  color: var(--md-sys-color-primary);
 }
 
 .settings-view__buttons {
